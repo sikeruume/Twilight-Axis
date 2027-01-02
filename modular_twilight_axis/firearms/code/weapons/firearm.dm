@@ -510,7 +510,7 @@
 /obj/item/gun/ballistic/twilight_firearm/proc/apply_firearm_ranged_accuracy(obj/projectile/BB, mob/living/user)
 	if(!BB || !user)
 		return
-	var/level = max(1, (user.STAPER - 9))
+	var/level = user.get_skill_level(/datum/skill/combat/twilight_firearms)
 	BB.aim_peak = (ACC_RANGED_BASE + (level * ACC_RANGED_PER_SKILL)) * accfactor
 
 /obj/item/gun/ballistic/twilight_firearm/attackby(obj/item/A, mob/user, params)
