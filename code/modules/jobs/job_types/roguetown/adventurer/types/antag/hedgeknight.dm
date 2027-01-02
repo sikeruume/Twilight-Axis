@@ -58,6 +58,7 @@
 
 	H.adjust_blindness(-3)
 	H.set_blindness(0)
+	H.set_patron(/datum/patron/inhumen/matthios)
 
 /datum/class_choice/hedgeknight_weapon
 	name = "Weapon"
